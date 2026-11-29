@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-11-28"
+last_generated: "2026-11-29"
 target_keywords:
   - 4321理财法则
   - ETF开户流程
@@ -32,7 +32,7 @@ topics:
   - title: "指数基金和主动型基金怎么选：全面对比与适用人群"
     keywords: "指数基金和主动基金区别, 指数基金怎么选, 主动基金对比"
     slug: "index-fund-vs-active-fund"
-    status: pending
+    status: published
   - title: "个人资产配置入门：标准普尔家庭资产象限图怎么用"
     keywords: "家庭资产配置, 标准普尔象限图, 资产配置比例"
     slug: "personal-asset-allocation-quadrant"
@@ -40,7 +40,7 @@ topics:
   - title: "信用卡分期还款的真实利率是多少，划不划算"
     keywords: "信用卡分期利率, 分期手续费计算, 信用卡分期划算吗"
     slug: "credit-card-installment-real-interest-rate"
-    status: pending
+    status: published
   - title: "工资到手如何分配：4321理财法则实操指南"
     keywords: "4321理财法则, 工资分配方法, 工资理财规划"
     slug: "salary-allocation-4321-rule"
