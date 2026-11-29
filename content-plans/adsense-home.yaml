@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-11-28"
+last_generated: "2026-11-29"
 target_keywords:
   - 2fa comparison
   - 3-2-1 backup strategy
@@ -108,7 +108,7 @@ topics:
   - title: "How to Do Deep Research with Search Engines: A Step-by-Step Method"
     keywords: "deep research online method, how to research a topic, effective search research"
     slug: "deep-research-search-engine-method"
-    status: pending
+    status: published
   - title: "How to Spot AI-Generated Content Online: Practical Signs"
     keywords: "how to spot ai generated content, ai content detection signs, recognize ai writing"
     slug: "how-to-spot-ai-generated-content"
