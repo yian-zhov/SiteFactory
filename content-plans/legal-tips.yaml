@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-11-28"
+last_generated: "2026-11-29"
 target_keywords:
   - accident checklist
   - apartment lease tips
@@ -76,7 +76,7 @@ topics:
   - title: "How to Protect Yourself from Identity Theft Legally"
     keywords: "identity theft protection, legal steps identity theft, stolen identity"
     slug: "protect-yourself-identity-theft-legally"
-    status: pending
+    status: published
   - title: "Freelancer Contracts: Essential Clauses Every Freelancer Needs"
     keywords: "freelancer contract, freelance agreement clauses, freelance legal tips"
     slug: "freelancer-contract-essential-clauses"
