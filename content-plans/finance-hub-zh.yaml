@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-11-30"
+last_generated: "2026-12-01"
 target_keywords:
   - 4321理财法则
   - ETF开户流程
@@ -44,7 +44,7 @@ topics:
   - title: "工资到手如何分配：4321理财法则实操指南"
     keywords: "4321理财法则, 工资分配方法, 工资理财规划"
     slug: "salary-allocation-4321-rule"
-    status: pending
+    status: published
   - title: "国债怎么买：储蓄国债和记账式国债的购买流程与区别"
     keywords: "国债怎么买, 储蓄国债购买, 记账式国债区别"
     slug: "how-to-buy-treasury-bonds"
