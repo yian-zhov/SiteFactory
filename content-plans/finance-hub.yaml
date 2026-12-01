@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2026-11-30"
+last_generated: "2026-12-01"
 target_keywords:
   - 401k explained
   - 50 30 20 budgeting
@@ -108,7 +108,7 @@ topics:
   - title: "How to Save Money on Taxes With a Health Savings Account"
     keywords: "health savings account tax benefits, hsa investing, how to use an hsa"
     slug: "save-taxes-health-savings-account"
-    status: pending
+    status: published
   - title: "Debt Avalanche vs Debt Snowball: Which Pays Off Faster?"
     keywords: "debt avalanche vs debt snowball, which debt payoff method, debt payoff strategies"
     slug: "debt-avalanche-vs-debt-snowball"
