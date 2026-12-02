@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-01"
+last_generated: "2026-12-02"
 target_keywords:
   - 2fa guide
   - account security recovery
@@ -28,7 +28,7 @@ topics:
   - title: "How to Search Within a Specific Website Using Google"
     keywords: "search within a website, site search google, site: operator"
     slug: "search-within-specific-website-google"
-    status: pending
+    status: published
   - title: "How to Find Exact Phrases and Exclude Words in Google Search"
     keywords: "exact phrase search, exclude words google search, quotation marks search"
     slug: "exact-phrase-exclude-words-google-search"
