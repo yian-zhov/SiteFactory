@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-01"
+last_generated: "2026-12-02"
 target_keywords:
   - 4321理财法则
   - ETF开户流程
@@ -48,7 +48,7 @@ topics:
   - title: "国债怎么买：储蓄国债和记账式国债的购买流程与区别"
     keywords: "国债怎么买, 储蓄国债购买, 记账式国债区别"
     slug: "how-to-buy-treasury-bonds"
-    status: pending
+    status: published
   - title: "年化收益率和实际收益怎么换算，别被高收益数字骗了"
     keywords: "年化收益率怎么算, 实际收益计算, 年化收益换算"
     slug: "annualized-return-vs-actual-return"
