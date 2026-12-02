@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-01"
+last_generated: "2026-12-02"
 target_keywords:
   - accident checklist
   - apartment lease tips
@@ -88,7 +88,7 @@ topics:
   - title: "Defamation Basics: When Can You Sue for Libel or Slander?"
     keywords: "defamation lawsuit, libel vs slander, sue for defamation"
     slug: "defamation-basics-libel-slander"
-    status: pending
+    status: published
   - title: "What Happens During Probate and How to Prepare"
     keywords: "probate process, what is probate, probate preparation"
     slug: "what-happens-during-probate"
