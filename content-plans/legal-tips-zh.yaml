@@ -4,7 +4,7 @@
 site: legal-tips-zh
 niche: "法律小知识"
 publishing_schedule: "daily"
-last_generated: "2026-12-01"
+last_generated: "2026-12-02"
 target_keywords:
   - 12315投诉流程
   - 七天无理由退货
@@ -96,7 +96,7 @@ topics:
   - title: "个人信息被泄露怎么办：维权途径与举报渠道"
     keywords: "个人信息泄露怎么办, 个人信息保护维权, 信息泄露举报"
     slug: "personal-data-leak-remedies"
-    status: pending
+    status: published
   - title: "遭遇网络诈骗如何报案：证据保存与追损步骤"
     keywords: "网络诈骗怎么报案, 被骗钱怎么追回, 网络诈骗证据"
     slug: "online-fraud-reporting-and-recovery"
