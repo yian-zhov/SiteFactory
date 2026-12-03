@@ -4,7 +4,7 @@
 site: legal-tips-zh
 niche: "法律小知识"
 publishing_schedule: "daily"
-last_generated: "2026-12-02"
+last_generated: "2026-12-03"
 target_keywords:
   - 12315投诉流程
   - 七天无理由退货
@@ -104,7 +104,7 @@ topics:
   - title: "行政诉讼怎么起诉：民告官的受理条件与流程"
     keywords: "行政诉讼起诉流程, 民告官怎么起诉, 行政诉讼受理条件"
     slug: "administrative-lawsuit-filing-guide"
-    status: pending
+    status: published
   - title: "轻微伤与轻伤鉴定区别：打架斗殴的法律后果"
     keywords: "轻微伤和轻伤区别, 伤情鉴定标准, 打架斗殴法律责任"
     slug: "minor-vs-light-injury-legal-consequences"
