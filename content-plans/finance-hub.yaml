@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2026-12-02"
+last_generated: "2026-12-03"
 target_keywords:
   - 50/30/20 budget rule
   - annuities explained
@@ -24,7 +24,7 @@ topics:
   - title: "50/30/20 Budget Rule Explained: Is It Right for You?"
     keywords: "50/30/20 budget rule, budgeting methods, how to budget income"
     slug: "50-30-20-budget-rule-explained"
-    status: pending
+    status: published
   - title: "Index Funds vs ETFs: Which Should Beginners Choose?"
     keywords: "index funds vs etfs, index funds for beginners, etf investing"
     slug: "index-funds-vs-etfs-beginners"
@@ -40,7 +40,7 @@ topics:
   - title: "How to Start Investing with Just $100"
     keywords: "how to start investing with 100 dollars, investing for beginners, small amount investing"
     slug: "start-investing-with-100-dollars"
-    status: pending
+    status: published
   - title: "What Is Compound Interest and How Does It Grow Your Wealth?"
     keywords: "compound interest explained, how compound interest works, compound interest investing"
     slug: "what-is-compound-interest"
@@ -52,7 +52,7 @@ topics:
   - title: "Dollar-Cost Averaging: Does It Really Work for Investors?"
     keywords: "dollar cost averaging, dca investing strategy, lump sum vs dollar cost averaging"
     slug: "dollar-cost-averaging-explained"
-    status: pending
+    status: published
   - title: "How to Create a Monthly Budget That Actually Works"
     keywords: "how to create a monthly budget, monthly budget template, budgeting for beginners"
     slug: "create-monthly-budget-that-works"
@@ -60,7 +60,7 @@ topics:
   - title: "S&P 500 Index Funds: Best Options for Long-Term Investors"
     keywords: "best s&p 500 index funds, s&p 500 investing, index fund comparison"
     slug: "best-sp-500-index-funds"
-    status: pending
+    status: published
   - title: "How to Save Money on Groceries: 15 Practical Tips"
     keywords: "how to save money on groceries, grocery budget tips, reduce grocery spending"
     slug: "save-money-on-groceries-tips"
