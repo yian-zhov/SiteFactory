@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-03"
+last_generated: "2026-12-04"
 target_keywords:
   - 4321理财法则
   - ETF开户流程
@@ -56,7 +56,7 @@ topics:
   - title: "保险怎么买才不踩坑：重疾险、医疗险、意外险配置顺序"
     keywords: "保险怎么买, 重疾险医疗险区别, 保险配置顺序"
     slug: "insurance-purchase-guide-order"
-    status: pending
+    status: published
   - title: "复利是什么：用复利计算看懂长期投资的力量"
     keywords: "复利是什么意思, 复利计算公式, 复利效应"
     slug: "what-is-compound-interest"
