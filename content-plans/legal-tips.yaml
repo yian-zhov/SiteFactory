@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-03"
+last_generated: "2026-12-04"
 target_keywords:
   - accident checklist
   - apartment lease tips
@@ -96,7 +96,7 @@ topics:
   - title: "How to Legally Break a Lease Early Without Penalties"
     keywords: "break lease early, early lease termination, lease break penalties"
     slug: "how-to-break-lease-early-legally"
-    status: pending
+    status: published
   - title: "Online Shopping Rights: How to Get a Refund or Replacement"
     keywords: "online shopping refund rights, faulty product refund, consumer rights online"
     slug: "online-shopping-refund-rights"
@@ -104,7 +104,7 @@ topics:
   - title: "How to Report Workplace Harassment and Protect Your Job"
     keywords: "report workplace harassment, workplace harassment steps, harassment legal rights"
     slug: "how-to-report-workplace-harassment"
-    status: pending
+    status: published
   - title: "Do You Need a Lawyer for an Uncontested Divorce?"
     keywords: "uncontested divorce lawyer, diy divorce, uncontested divorce process"
     slug: "lawyer-for-uncontested-divorce"
