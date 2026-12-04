@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2026-12-03"
+last_generated: "2026-12-04"
 target_keywords:
   - 50/30/20 budget rule
   - annuities explained
@@ -32,7 +32,7 @@ topics:
   - title: "How to Pay Off Credit Card Debt Fast: 5 Proven Strategies"
     keywords: "how to pay off credit card debt, debt payoff strategies, credit card debt help"
     slug: "pay-off-credit-card-debt-fast"
-    status: pending
+    status: published
   - title: "Roth IRA vs Traditional IRA: Complete Comparison Guide"
     keywords: "roth ira vs traditional ira, ira comparison, retirement account guide"
     slug: "roth-ira-vs-traditional-ira"
@@ -56,7 +56,7 @@ topics:
   - title: "How to Create a Monthly Budget That Actually Works"
     keywords: "how to create a monthly budget, monthly budget template, budgeting for beginners"
     slug: "create-monthly-budget-that-works"
-    status: pending
+    status: published
   - title: "S&P 500 Index Funds: Best Options for Long-Term Investors"
     keywords: "best s&p 500 index funds, s&p 500 investing, index fund comparison"
     slug: "best-sp-500-index-funds"
@@ -68,7 +68,7 @@ topics:
   - title: "Emergency Fund vs Investing: How to Prioritize Your Money"
     keywords: "emergency fund vs investing, savings priority, financial planning order"
     slug: "emergency-fund-vs-investing"
-    status: pending
+    status: published
   - title: "What Is a High-Yield Savings Account and Should You Open One?"
     keywords: "high yield savings account, best savings accounts, high yield savings explained"
     slug: "what-is-high-yield-savings-account"
@@ -76,7 +76,7 @@ topics:
   - title: "How to Read a Stock Quote: Beginner's Guide"
     keywords: "how to read a stock quote, understanding stock market data, stock quote basics"
     slug: "how-to-read-stock-quote"
-    status: pending
+    status: published
   - title: "Debt Snowball vs Debt Avalanche: Which Method Saves More?"
     keywords: "debt snowball vs debt avalanche, debt payoff methods, fastest way to pay off debt"
     slug: "debt-snowball-vs-avalanche"
