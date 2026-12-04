@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-03"
+last_generated: "2026-12-04"
 target_keywords:
   - 2fa guide
   - account security recovery
@@ -36,7 +36,7 @@ topics:
   - title: "How to Use Google Reverse Image Search to Identify Photos"
     keywords: "google reverse image search, reverse image lookup, find image source"
     slug: "google-reverse-image-search-guide"
-    status: pending
+    status: published
   - title: "How to Search Effectively on Google Scholar for Research"
     keywords: "google scholar search tips, scholarly search techniques, google scholar research"
     slug: "search-effectively-google-scholar"
