@@ -4,7 +4,7 @@
 site: legal-tips-zh
 niche: "法律小知识"
 publishing_schedule: "daily"
-last_generated: "2026-12-04"
+last_generated: "2026-12-05"
 target_keywords:
   - LPR四倍
   - N+1赔偿标准
@@ -24,7 +24,7 @@ topics:
   - title: "被公司辞退如何申请经济补偿金？N、N+1、2N全解析"
     keywords: "经济补偿金怎么算,被辞退有补偿吗,N+1赔偿标准"
     slug: "severance-pay-calculation-guide"
-    status: pending
+    status: published
   - title: "民间借贷没有借条怎么办？补救证据与维权方法"
     keywords: "没有借条怎么要回钱,民间借贷证据,借贷纠纷起诉"
     slug: "no-iou-loan-recovery-evidence"
