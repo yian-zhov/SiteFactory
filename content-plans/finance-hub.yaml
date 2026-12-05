@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2026-12-04"
+last_generated: "2026-12-05"
 target_keywords:
   - 50/30/20 budget rule
   - annuities explained
@@ -48,7 +48,7 @@ topics:
   - title: "10 Ways to Improve Your Credit Score Quickly"
     keywords: "how to improve credit score, credit score tips, raise credit score fast"
     slug: "ways-to-improve-credit-score"
-    status: pending
+    status: published
   - title: "Dollar-Cost Averaging: Does It Really Work for Investors?"
     keywords: "dollar cost averaging, dca investing strategy, lump sum vs dollar cost averaging"
     slug: "dollar-cost-averaging-explained"
