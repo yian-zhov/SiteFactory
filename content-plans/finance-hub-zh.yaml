@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-04"
+last_generated: "2026-12-05"
 target_keywords:
   - 4321理财法则
   - ETF开户流程
@@ -60,7 +60,7 @@ topics:
   - title: "复利是什么：用复利计算看懂长期投资的力量"
     keywords: "复利是什么意思, 复利计算公式, 复利效应"
     slug: "what-is-compound-interest"
-    status: pending
+    status: published
   - title: "应急备用金该存多少、放在哪里最合适"
     keywords: "应急备用金多少合适, 备用金放哪里, 家庭应急资金"
     slug: "emergency-fund-amount-and-placement"
