@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-04"
+last_generated: "2026-12-05"
 target_keywords:
   - 2fa guide
   - account security recovery
@@ -40,7 +40,7 @@ topics:
   - title: "How to Search Effectively on Google Scholar for Research"
     keywords: "google scholar search tips, scholarly search techniques, google scholar research"
     slug: "search-effectively-google-scholar"
-    status: pending
+    status: published
   - title: "Google Search Operators vs AI Search: Which Finds Better Results?"
     keywords: "google search operators vs ai, ai search engines comparison, best way to search"
     slug: "search-operators-vs-ai-search-comparison"
