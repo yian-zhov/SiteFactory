@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-04"
+last_generated: "2026-12-05"
 target_keywords:
   - accident checklist
   - apartment lease tips
@@ -100,7 +100,7 @@ topics:
   - title: "Online Shopping Rights: How to Get a Refund or Replacement"
     keywords: "online shopping refund rights, faulty product refund, consumer rights online"
     slug: "online-shopping-refund-rights"
-    status: pending
+    status: published
   - title: "How to Report Workplace Harassment and Protect Your Job"
     keywords: "report workplace harassment, workplace harassment steps, harassment legal rights"
     slug: "how-to-report-workplace-harassment"
