@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-05"
+last_generated: "2026-12-06"
 target_keywords:
   - 2fa guide
   - account security recovery
@@ -44,7 +44,7 @@ topics:
   - title: "Google Search Operators vs AI Search: Which Finds Better Results?"
     keywords: "google search operators vs ai, ai search engines comparison, best way to search"
     slug: "search-operators-vs-ai-search-comparison"
-    status: pending
+    status: published
   - title: "How to Verify Online Information: A Practical Fact-Checking Guide"
     keywords: "how to fact check online, verify information online, fact checking guide"
     slug: "verify-online-information-fact-checking-guide"
