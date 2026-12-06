@@ -4,7 +4,7 @@
 site: legal-tips-zh
 niche: "法律小知识"
 publishing_schedule: "daily"
-last_generated: "2026-12-05"
+last_generated: "2026-12-06"
 target_keywords:
   - LPR四倍
   - N+1赔偿标准
@@ -28,7 +28,7 @@ topics:
   - title: "民间借贷没有借条怎么办？补救证据与维权方法"
     keywords: "没有借条怎么要回钱,民间借贷证据,借贷纠纷起诉"
     slug: "no-iou-loan-recovery-evidence"
-    status: pending
+    status: published
   - title: "离婚财产怎么分割？夫妻共同财产认定与分割原则"
     keywords: "离婚财产分割,夫妻共同财产认定,离婚房产怎么分"
     slug: "divorce-property-division-rules"
