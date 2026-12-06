@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-05"
+last_generated: "2026-12-06"
 target_keywords:
   - accident checklist
   - apartment lease tips
@@ -108,7 +108,7 @@ topics:
   - title: "Do You Need a Lawyer for an Uncontested Divorce?"
     keywords: "uncontested divorce lawyer, diy divorce, uncontested divorce process"
     slug: "lawyer-for-uncontested-divorce"
-    status: pending
+    status: published
   - title: "Copyright Basics: How to Protect Your Creative Work"
     keywords: "how to copyright work, copyright protection, protect creative work"
     slug: "copyright-basics-protect-creative-work"
