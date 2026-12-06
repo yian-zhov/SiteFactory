@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2026-12-05"
+last_generated: "2026-12-06"
 target_keywords:
   - 50/30/20 budget rule
   - annuities explained
@@ -64,7 +64,7 @@ topics:
   - title: "How to Save Money on Groceries: 15 Practical Tips"
     keywords: "how to save money on groceries, grocery budget tips, reduce grocery spending"
     slug: "save-money-on-groceries-tips"
-    status: pending
+    status: published
   - title: "Emergency Fund vs Investing: How to Prioritize Your Money"
     keywords: "emergency fund vs investing, savings priority, financial planning order"
     slug: "emergency-fund-vs-investing"
