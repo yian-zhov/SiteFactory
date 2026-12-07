@@ -4,7 +4,7 @@
 site: legal-tips-zh
 niche: "法律小知识"
 publishing_schedule: "daily"
-last_generated: "2026-12-06"
+last_generated: "2026-12-07"
 target_keywords:
   - LPR四倍
   - N+1赔偿标准
@@ -32,7 +32,7 @@ topics:
   - title: "离婚财产怎么分割？夫妻共同财产认定与分割原则"
     keywords: "离婚财产分割,夫妻共同财产认定,离婚房产怎么分"
     slug: "divorce-property-division-rules"
-    status: pending
+    status: published
   - title: "子女抚养权怎么争取？法院判决标准与证据准备"
     keywords: "抚养权怎么争取,子女抚养权判决标准,离婚孩子归谁"
     slug: "child-custody-court-criteria"
@@ -40,7 +40,7 @@ topics:
   - title: "交通事故责任认定后如何索赔？赔偿项目与流程详解"
     keywords: "交通事故赔偿项目,交通事故索赔流程,责任认定书怎么赔"
     slug: "traffic-accident-compensation-claims"
-    status: pending
+    status: published
   - title: "租房押金不退怎么办？房东克扣押金的维权途径"
     keywords: "租房押金不退怎么办,房东不退押金,租房押金纠纷"
     slug: "rental-deposit-refund-dispute"
