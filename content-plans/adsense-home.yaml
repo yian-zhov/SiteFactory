@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-06"
+last_generated: "2026-12-07"
 target_keywords:
   - 2fa guide
   - account security recovery
@@ -48,7 +48,7 @@ topics:
   - title: "How to Verify Online Information: A Practical Fact-Checking Guide"
     keywords: "how to fact check online, verify information online, fact checking guide"
     slug: "verify-online-information-fact-checking-guide"
-    status: pending
+    status: published
   - title: "How to Spot Fake News and Misinformation Online"
     keywords: "how to spot fake news, misinformation detection, identify fake news"
     slug: "spot-fake-news-misinformation-online"
