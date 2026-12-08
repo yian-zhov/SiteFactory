@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2026-12-07"
+last_generated: "2026-12-08"
 target_keywords:
   - 50/30/20 budget rule
   - annuities explained
@@ -80,7 +80,7 @@ topics:
   - title: "Debt Snowball vs Debt Avalanche: Which Method Saves More?"
     keywords: "debt snowball vs debt avalanche, debt payoff methods, fastest way to pay off debt"
     slug: "debt-snowball-vs-avalanche"
-    status: pending
+    status: published
   - title: "How Much Should You Save for Retirement? A Calculator Guide"
     keywords: "how much to save for retirement, retirement savings guide, retirement calculator explained"
     slug: "how-much-to-save-for-retirement"
@@ -88,7 +88,7 @@ topics:
   - title: "Beginner's Guide to Dividend Investing for Passive Income"
     keywords: "dividend investing for beginners, passive income stocks, dividend stocks guide"
     slug: "dividend-investing-beginners-guide"
-    status: pending
+    status: published
   - title: "5 Budgeting Apps That Help You Track Spending in 2024"
     keywords: "best budgeting apps, spending tracker apps, budgeting software comparison"
     slug: "best-budgeting-apps-2024"
@@ -96,7 +96,7 @@ topics:
   - title: "Understanding Expense Ratios: How They Impact Your Returns"
     keywords: "expense ratio explained, mutual fund fees, expense ratio impact returns"
     slug: "understanding-expense-ratios"
-    status: pending
+    status: published
   - title: "How to Avoid Lifestyle Creep When Your Income Increases"
     keywords: "how to avoid lifestyle creep, lifestyle inflation, salary increase saving tips"
     slug: "avoid-lifestyle-creep"
