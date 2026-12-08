@@ -4,7 +4,7 @@
 site: legal-tips-zh
 niche: "法律小知识"
 publishing_schedule: "daily"
-last_generated: "2026-12-07"
+last_generated: "2026-12-08"
 target_keywords:
   - LPR四倍
   - N+1赔偿标准
@@ -36,7 +36,7 @@ topics:
   - title: "子女抚养权怎么争取？法院判决标准与证据准备"
     keywords: "抚养权怎么争取,子女抚养权判决标准,离婚孩子归谁"
     slug: "child-custody-court-criteria"
-    status: pending
+    status: published
   - title: "交通事故责任认定后如何索赔？赔偿项目与流程详解"
     keywords: "交通事故赔偿项目,交通事故索赔流程,责任认定书怎么赔"
     slug: "traffic-accident-compensation-claims"
