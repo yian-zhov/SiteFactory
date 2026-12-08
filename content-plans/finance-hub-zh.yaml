@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-07"
+last_generated: "2026-12-08"
 target_keywords:
   - 4321理财法则
   - ETF开户流程
@@ -72,7 +72,7 @@ topics:
   - title: "ETF是什么、怎么买：场内ETF开户与交易完整教程"
     keywords: "ETF怎么买, ETF开户流程, 场内ETF交易"
     slug: "what-is-etf-and-how-to-buy"
-    status: pending
+    status: published
   - title: "房贷提前还款划算吗：等额本息与等额本金对比分析"
     keywords: "房贷提前还款划算吗, 等额本息和等额本金, 提前还贷计算"
     slug: "should-you-prepay-mortgage"
