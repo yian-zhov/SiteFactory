@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-07"
+last_generated: "2026-12-08"
 target_keywords:
   - 2fa guide
   - account security recovery
@@ -52,7 +52,7 @@ topics:
   - title: "How to Spot Fake News and Misinformation Online"
     keywords: "how to spot fake news, misinformation detection, identify fake news"
     slug: "spot-fake-news-misinformation-online"
-    status: pending
+    status: published
   - title: "How to Check If a Website Is Safe Before Visiting It"
     keywords: "how to check if a website is safe, website safety checker, is this website safe"
     slug: "check-website-safe-before-visiting"
@@ -60,7 +60,7 @@ topics:
   - title: "How to Create Strong Passwords and Manage Them Safely"
     keywords: "strong password tips, password manager guide, create secure password"
     slug: "strong-passwords-manage-safely"
-    status: pending
+    status: published
   - title: "How to Recognize Phishing Emails and Avoid Scams"
     keywords: "how to recognize phishing emails, phishing scam examples, avoid email scams"
     slug: "recognize-phishing-emails-avoid-scams"
