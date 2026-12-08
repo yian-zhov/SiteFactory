@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-07"
+last_generated: "2026-12-08"
 target_keywords:
   - accident legal checklist
   - boundary dispute resolution
@@ -24,7 +24,7 @@ topics:
   - title: "What to Do Immediately After a Car Accident: Legal Checklist"
     keywords: "what to do after a car accident legally, car accident steps, accident legal checklist"
     slug: "what-to-do-after-car-accident-legal-checklist"
-    status: pending
+    status: published
   - title: "How to File a Small Claims Court Case Step by Step"
     keywords: "how to file small claims court, small claims process, filing small claims case"
     slug: "how-to-file-small-claims-court"
@@ -40,7 +40,7 @@ topics:
   - title: "Wrongful Termination: Signs You Have a Legal Case"
     keywords: "wrongful termination signs, illegal firing, wrongful termination case"
     slug: "wrongful-termination-signs-legal-case"
-    status: pending
+    status: published
   - title: "How to Respond to a Debt Collection Lawsuit"
     keywords: "respond to debt collection lawsuit, debt collection summons, debt lawsuit answer"
     slug: "respond-to-debt-collection-lawsuit"
