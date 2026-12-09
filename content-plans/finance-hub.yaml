@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2026-12-08"
+last_generated: "2026-12-09"
 target_keywords:
   - 50/30/20 budget rule
   - annuities explained
@@ -84,7 +84,7 @@ topics:
   - title: "How Much Should You Save for Retirement? A Calculator Guide"
     keywords: "how much to save for retirement, retirement savings guide, retirement calculator explained"
     slug: "how-much-to-save-for-retirement"
-    status: pending
+    status: published
   - title: "Beginner's Guide to Dividend Investing for Passive Income"
     keywords: "dividend investing for beginners, passive income stocks, dividend stocks guide"
     slug: "dividend-investing-beginners-guide"
@@ -100,7 +100,7 @@ topics:
   - title: "How to Avoid Lifestyle Creep When Your Income Increases"
     keywords: "how to avoid lifestyle creep, lifestyle inflation, salary increase saving tips"
     slug: "avoid-lifestyle-creep"
-    status: pending
+    status: published
   - title: "Rental Property vs REITs: Comparing Real Estate Investments"
     keywords: "rental property vs reits, real estate investing comparison, reit investing guide"
     slug: "rental-property-vs-reits"
