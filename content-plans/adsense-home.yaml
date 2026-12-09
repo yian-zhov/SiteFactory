@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-08"
+last_generated: "2026-12-09"
 target_keywords:
   - 2fa guide
   - account security recovery
@@ -56,7 +56,7 @@ topics:
   - title: "How to Check If a Website Is Safe Before Visiting It"
     keywords: "how to check if a website is safe, website safety checker, is this website safe"
     slug: "check-website-safe-before-visiting"
-    status: pending
+    status: published
   - title: "How to Create Strong Passwords and Manage Them Safely"
     keywords: "strong password tips, password manager guide, create secure password"
     slug: "strong-passwords-manage-safely"
@@ -68,7 +68,7 @@ topics:
   - title: "How to Enable Two-Factor Authentication on Major Accounts"
     keywords: "two-factor authentication setup, enable 2fa, 2fa guide"
     slug: "enable-two-factor-authentication-guide"
-    status: pending
+    status: published
   - title: "How to Browse the Web Privately: Tracking Protection Explained"
     keywords: "private browsing, stop online tracking, web privacy tips"
     slug: "browse-web-privately-tracking-protection"
