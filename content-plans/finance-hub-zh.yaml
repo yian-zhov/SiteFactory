@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-08"
+last_generated: "2026-12-09"
 target_keywords:
   - 4321理财法则
   - ETF开户流程
@@ -76,7 +76,7 @@ topics:
   - title: "房贷提前还款划算吗：等额本息与等额本金对比分析"
     keywords: "房贷提前还款划算吗, 等额本息和等额本金, 提前还贷计算"
     slug: "should-you-prepay-mortgage"
-    status: pending
+    status: published
   - title: "基金A类和C类有什么区别，长期持有选哪个"
     keywords: "基金A类和C类区别, 基金A类C类怎么选, 基金申购费"
     slug: "fund-class-a-vs-class-c"
