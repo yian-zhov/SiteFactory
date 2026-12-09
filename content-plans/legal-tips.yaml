@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-08"
+last_generated: "2026-12-09"
 target_keywords:
   - accident legal checklist
   - boundary dispute resolution
@@ -32,7 +32,7 @@ topics:
   - title: "Security Deposit Laws: How to Get Your Deposit Back"
     keywords: "security deposit laws, get security deposit back, landlord deposit return"
     slug: "security-deposit-laws-get-deposit-back"
-    status: pending
+    status: published
   - title: "How to Create a Simple Will Without a Lawyer"
     keywords: "how to create a will without a lawyer, simple will, diy will"
     slug: "how-to-create-simple-will-without-lawyer"
@@ -56,7 +56,7 @@ topics:
   - title: "How to Dispute an Incorrect Item on Your Credit Report"
     keywords: "how to dispute credit report, credit report error dispute, fix credit report mistakes"
     slug: "how-to-dispute-credit-report-error"
-    status: pending
+    status: published
   - title: "Employment Contract Review: Clauses You Should Never Sign"
     keywords: "employment contract clauses, review employment contract, unfair contract terms"
     slug: "employment-contract-clauses-to-avoid"
@@ -64,7 +64,7 @@ topics:
   - title: "How to Get a Restraining Order: Requirements and Process"
     keywords: "how to get a restraining order, restraining order requirements, order of protection process"
     slug: "how-to-get-restraining-order"
-    status: pending
+    status: published
   - title: "Neighbor Disputes Over Property Lines: Legal Options"
     keywords: "property line dispute, neighbor property line laws, boundary dispute resolution"
     slug: "neighbor-property-line-dispute-legal-options"
@@ -72,7 +72,7 @@ topics:
   - title: "What Is Probate and How to Avoid It"
     keywords: "what is probate, how to avoid probate, probate process explained"
     slug: "what-is-probate-how-to-avoid"
-    status: pending
+    status: published
   - title: "Defamation Basics: How to Prove Libel or Slander"
     keywords: "how to prove defamation, libel vs slander, defamation legal elements"
     slug: "defamation-basics-prove-libel-slander"
