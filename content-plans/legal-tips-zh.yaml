@@ -4,7 +4,7 @@
 site: legal-tips-zh
 niche: "法律小知识"
 publishing_schedule: "daily"
-last_generated: "2026-12-08"
+last_generated: "2026-12-09"
 target_keywords:
   - LPR四倍
   - N+1赔偿标准
@@ -44,7 +44,7 @@ topics:
   - title: "租房押金不退怎么办？房东克扣押金的维权途径"
     keywords: "租房押金不退怎么办,房东不退押金,租房押金纠纷"
     slug: "rental-deposit-refund-dispute"
-    status: pending
+    status: published
   - title: "网购商品质量问题如何维权？退货退款与三倍赔偿"
     keywords: "网购质量问题维权,七天无理由退货,网购假货赔偿"
     slug: "online-shopping-refund-rights"
@@ -52,7 +52,7 @@ topics:
   - title: "遗嘱怎么写才有效？五种遗嘱形式与常见无效情形"
     keywords: "遗嘱怎么写有效,自书遗嘱格式,遗嘱无效情形"
     slug: "how-to-write-valid-will"
-    status: pending
+    status: published
   - title: "法定继承顺序是什么？遗产分配比例与代位继承"
     keywords: "法定继承顺序,遗产分配比例,第一顺序继承人"
     slug: "statutory-inheritance-order"
@@ -60,7 +60,7 @@ topics:
   - title: "劳动合同到期不续签有补偿吗？终止与解除的区别"
     keywords: "合同到期不续签补偿,劳动合同终止,合同到期赔偿"
     slug: "contract-expiry-non-renewal-compensation"
-    status: pending
+    status: published
   - title: "工伤认定申请流程：多久申请、需要哪些材料"
     keywords: "工伤认定流程,工伤认定材料,工伤申请时限"
     slug: "work-injury-recognition-process"
@@ -68,7 +68,7 @@ topics:
   - title: "借条和欠条有什么区别？写借条必须注意的要点"
     keywords: "借条和欠条的区别,借条怎么写,借条模板"
     slug: "iou-vs-debt-note-difference"
-    status: pending
+    status: published
   - title: "定金和订金有什么区别？哪个能退一看就懂"
     keywords: "定金和订金的区别,定金能退吗,订金可以退吗"
     slug: "deposit-vs-earnest-money"
@@ -76,7 +76,7 @@ topics:
   - title: "试用期被辞退有补偿吗？试用期法律规定全解读"
     keywords: "试用期被辞退,试用期有补偿吗,试用期法律规定"
     slug: "probation-period-dismissal-rights"
-    status: pending
+    status: published
   - title: "个人信息被泄露怎么维权？法律依据与投诉渠道"
     keywords: "个人信息泄露维权,个人信息保护法,信息泄露投诉"
     slug: "personal-data-leak-rights"
@@ -84,7 +84,7 @@ topics:
   - title: "民间借贷利息怎么算合法？LPR四倍利率上限详解"
     keywords: "民间借贷利息,借贷利率上限,LPR四倍"
     slug: "private-loan-interest-rate-limit"
-    status: pending
+    status: published
   - title: "写起诉状需要什么格式？民事起诉状模板与要点"
     keywords: "民事起诉状怎么写,起诉状模板,起诉状格式"
     slug: "civil-complaint-format-template"
