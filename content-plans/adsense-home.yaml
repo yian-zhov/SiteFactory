@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-09"
+last_generated: "2026-12-10"
 target_keywords:
   - 2fa guide
   - account security recovery
@@ -64,7 +64,7 @@ topics:
   - title: "How to Recognize Phishing Emails and Avoid Scams"
     keywords: "how to recognize phishing emails, phishing scam examples, avoid email scams"
     slug: "recognize-phishing-emails-avoid-scams"
-    status: pending
+    status: published
   - title: "How to Enable Two-Factor Authentication on Major Accounts"
     keywords: "two-factor authentication setup, enable 2fa, 2fa guide"
     slug: "enable-two-factor-authentication-guide"
