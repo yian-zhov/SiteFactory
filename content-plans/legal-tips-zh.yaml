@@ -4,7 +4,7 @@
 site: legal-tips-zh
 niche: "法律小知识"
 publishing_schedule: "daily"
-last_generated: "2026-12-09"
+last_generated: "2026-12-10"
 target_keywords:
   - LPR四倍
   - N+1赔偿标准
@@ -48,7 +48,7 @@ topics:
   - title: "网购商品质量问题如何维权？退货退款与三倍赔偿"
     keywords: "网购质量问题维权,七天无理由退货,网购假货赔偿"
     slug: "online-shopping-refund-rights"
-    status: pending
+    status: published
   - title: "遗嘱怎么写才有效？五种遗嘱形式与常见无效情形"
     keywords: "遗嘱怎么写有效,自书遗嘱格式,遗嘱无效情形"
     slug: "how-to-write-valid-will"
