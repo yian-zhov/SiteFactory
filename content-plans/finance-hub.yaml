@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2026-12-10"
+last_generated: "2026-12-11"
 target_keywords:
   - 50/30/20 budget rule
   - annuities explained
@@ -104,7 +104,7 @@ topics:
   - title: "Rental Property vs REITs: Comparing Real Estate Investments"
     keywords: "rental property vs reits, real estate investing comparison, reit investing guide"
     slug: "rental-property-vs-reits"
-    status: pending
+    status: published
   - title: "How to Set Financial Goals That You Will Actually Achieve"
     keywords: "how to set financial goals, smart financial goals, personal finance goal setting"
     slug: "set-financial-goals-achieve"
