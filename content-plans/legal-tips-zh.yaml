@@ -4,7 +4,7 @@
 site: legal-tips-zh
 niche: "法律小知识"
 publishing_schedule: "daily"
-last_generated: "2026-12-10"
+last_generated: "2026-12-11"
 target_keywords:
   - LPR四倍
   - N+1赔偿标准
@@ -56,7 +56,7 @@ topics:
   - title: "法定继承顺序是什么？遗产分配比例与代位继承"
     keywords: "法定继承顺序,遗产分配比例,第一顺序继承人"
     slug: "statutory-inheritance-order"
-    status: pending
+    status: published
   - title: "劳动合同到期不续签有补偿吗？终止与解除的区别"
     keywords: "合同到期不续签补偿,劳动合同终止,合同到期赔偿"
     slug: "contract-expiry-non-renewal-compensation"
