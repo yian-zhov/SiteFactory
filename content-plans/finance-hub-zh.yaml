@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-10"
+last_generated: "2026-12-11"
 target_keywords:
   - 4321理财法则
   - ETF开户流程
@@ -84,7 +84,7 @@ topics:
   - title: "年收入20万家庭如何做理财规划：分阶段方案"
     keywords: "年收入20万理财, 家庭理财方案, 中等收入理财规划"
     slug: "family-financial-plan-200k-income"
-    status: pending
+    status: published
   - title: "黄金怎么投资：实物金、纸黄金、黄金ETF全面对比"
     keywords: "黄金怎么投资, 黄金ETF, 纸黄金和实物金区别"
     slug: "how-to-invest-in-gold-comparison"
