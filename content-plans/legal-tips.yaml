@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-10"
+last_generated: "2026-12-11"
 target_keywords:
   - accident legal checklist
   - boundary dispute resolution
@@ -60,7 +60,7 @@ topics:
   - title: "Employment Contract Review: Clauses You Should Never Sign"
     keywords: "employment contract clauses, review employment contract, unfair contract terms"
     slug: "employment-contract-clauses-to-avoid"
-    status: pending
+    status: published
   - title: "How to Get a Restraining Order: Requirements and Process"
     keywords: "how to get a restraining order, restraining order requirements, order of protection process"
     slug: "how-to-get-restraining-order"
