@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-11"
+last_generated: "2026-12-12"
 target_keywords:
   - 4321理财法则
   - ETF开户流程
@@ -88,7 +88,7 @@ topics:
   - title: "黄金怎么投资：实物金、纸黄金、黄金ETF全面对比"
     keywords: "黄金怎么投资, 黄金ETF, 纸黄金和实物金区别"
     slug: "how-to-invest-in-gold-comparison"
-    status: pending
+    status: published
   - title: "基金净值高好还是低好，净值高低与投资价值的关系"
     keywords: "基金净值高低, 基金净值高能买吗, 净值与收益关系"
     slug: "fund-nav-high-or-low"
