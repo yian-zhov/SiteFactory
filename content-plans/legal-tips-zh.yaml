@@ -4,7 +4,7 @@
 site: legal-tips-zh
 niche: "法律小知识"
 publishing_schedule: "daily"
-last_generated: "2026-12-11"
+last_generated: "2026-12-12"
 target_keywords:
   - LPR四倍
   - N+1赔偿标准
@@ -64,7 +64,7 @@ topics:
   - title: "工伤认定申请流程：多久申请、需要哪些材料"
     keywords: "工伤认定流程,工伤认定材料,工伤申请时限"
     slug: "work-injury-recognition-process"
-    status: pending
+    status: published
   - title: "借条和欠条有什么区别？写借条必须注意的要点"
     keywords: "借条和欠条的区别,借条怎么写,借条模板"
     slug: "iou-vs-debt-note-difference"
