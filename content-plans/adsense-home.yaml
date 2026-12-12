@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-11"
+last_generated: "2026-12-12"
 target_keywords:
   - 2fa guide
   - account security recovery
@@ -76,7 +76,7 @@ topics:
   - title: "How to Use Keyboard Shortcuts to Search and Navigate Faster"
     keywords: "keyboard shortcuts search, browser keyboard shortcuts, navigate faster shortcuts"
     slug: "keyboard-shortcuts-search-navigate-faster"
-    status: pending
+    status: published
   - title: "How to Organize Browser Tabs and Bookmarks for Faster Work"
     keywords: "organize browser tabs, bookmark management tips, tab management workflow"
     slug: "organize-browser-tabs-bookmarks"
