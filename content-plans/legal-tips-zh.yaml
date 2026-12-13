@@ -4,7 +4,7 @@
 site: legal-tips-zh
 niche: "法律小知识"
 publishing_schedule: "daily"
-last_generated: "2026-12-12"
+last_generated: "2026-12-13"
 target_keywords:
   - LPR四倍
   - N+1赔偿标准
@@ -72,7 +72,7 @@ topics:
   - title: "定金和订金有什么区别？哪个能退一看就懂"
     keywords: "定金和订金的区别,定金能退吗,订金可以退吗"
     slug: "deposit-vs-earnest-money"
-    status: pending
+    status: published
   - title: "试用期被辞退有补偿吗？试用期法律规定全解读"
     keywords: "试用期被辞退,试用期有补偿吗,试用期法律规定"
     slug: "probation-period-dismissal-rights"
