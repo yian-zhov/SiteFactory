@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-12"
+last_generated: "2026-12-13"
 target_keywords:
   - accident legal checklist
   - boundary dispute resolution
@@ -76,7 +76,7 @@ topics:
   - title: "Defamation Basics: How to Prove Libel or Slander"
     keywords: "how to prove defamation, libel vs slander, defamation legal elements"
     slug: "defamation-basics-prove-libel-slander"
-    status: pending
+    status: published
   - title: "How to Legally Break a Lease Early"
     keywords: "how to break a lease early, early lease termination, legal reasons to break lease"
     slug: "how-to-legally-break-lease-early"
