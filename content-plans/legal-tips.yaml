@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-13"
+last_generated: "2026-12-14"
 target_keywords:
   - accident legal checklist
   - boundary dispute resolution
@@ -80,7 +80,7 @@ topics:
   - title: "How to Legally Break a Lease Early"
     keywords: "how to break a lease early, early lease termination, legal reasons to break lease"
     slug: "how-to-legally-break-lease-early"
-    status: pending
+    status: published
   - title: "Consumer Rights: How to Handle a Faulty Product Purchase"
     keywords: "consumer rights faulty product, refund rights, defective product legal options"
     slug: "consumer-rights-faulty-product-purchase"
