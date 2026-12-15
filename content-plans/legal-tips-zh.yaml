@@ -4,7 +4,7 @@
 site: legal-tips-zh
 niche: "法律小知识"
 publishing_schedule: "daily"
-last_generated: "2026-12-14"
+last_generated: "2026-12-15"
 target_keywords:
   - LPR四倍
   - N+1赔偿标准
@@ -88,7 +88,7 @@ topics:
   - title: "写起诉状需要什么格式？民事起诉状模板与要点"
     keywords: "民事起诉状怎么写,起诉状模板,起诉状格式"
     slug: "civil-complaint-format-template"
-    status: pending
+    status: published
   - title: "离婚协议书怎么写？必备条款与常见漏洞"
     keywords: "离婚协议书怎么写,离婚协议模板,离婚协议注意事项"
     slug: "divorce-agreement-writing-tips"
