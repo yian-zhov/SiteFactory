@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2026-12-14"
+last_generated: "2026-12-15"
 target_keywords:
   - 401k employer match
   - 50/30/20 budget rule
@@ -32,7 +32,7 @@ topics:
   - title: "Debt Snowball vs Debt Avalanche: Which Works Better?"
     keywords: "debt snowball vs debt avalanche, debt payoff methods, fastest way to pay off debt"
     slug: "debt-snowball-vs-debt-avalanche"
-    status: pending
+    status: published
   - title: "How to Improve Your Credit Score in 90 Days"
     keywords: "how to improve credit score, credit score tips, raise credit score quickly"
     slug: "improve-credit-score-90-days"
@@ -48,7 +48,7 @@ topics:
   - title: "How to Start Investing with Only $100"
     keywords: "how to start investing with little money, investing with 100 dollars, beginner investing"
     slug: "start-investing-with-100-dollars"
-    status: pending
+    status: published
   - title: "Dollar-Cost Averaging: How It Works and When to Use It"
     keywords: "dollar cost averaging, DCA investing strategy, lump sum vs dollar cost averaging"
     slug: "dollar-cost-averaging-guide"
@@ -56,7 +56,7 @@ topics:
   - title: "ETFs for Beginners: How to Build a Simple Portfolio"
     keywords: "etfs for beginners, how to invest in etfs, simple etf portfolio"
     slug: "etfs-for-beginners-portfolio"
-    status: pending
+    status: published
   - title: "Roth IRA vs Traditional IRA: Which Is Right for You?"
     keywords: "roth ira vs traditional ira, roth vs traditional, ira comparison"
     slug: "roth-ira-vs-traditional-ira"
