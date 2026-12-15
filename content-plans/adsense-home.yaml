@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-14"
+last_generated: "2026-12-15"
 target_keywords:
   - 2fa guide
   - account security recovery
@@ -88,7 +88,7 @@ topics:
   - title: "How to Build a Knowledge Management Workflow for Web Research"
     keywords: "knowledge management workflow, web research workflow, organize research notes"
     slug: "knowledge-management-workflow-web-research"
-    status: pending
+    status: published
   - title: "How to Use RSS Readers to Follow Websites Without Social Media"
     keywords: "rss reader guide, follow websites rss, rss feed setup"
     slug: "rss-readers-follow-websites"
