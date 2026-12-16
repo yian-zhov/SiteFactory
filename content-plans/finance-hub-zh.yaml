@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-15"
+last_generated: "2026-12-16"
 target_keywords:
   - 4321理财法则
   - ETF开户流程
@@ -104,7 +104,7 @@ topics:
   - title: "存款利率下调后，闲钱放哪里收益更高"
     keywords: "存款利率下调, 闲钱怎么理财, 存款替代产品"
     slug: "where-to-put-money-after-rate-cut"
-    status: pending
+    status: published
   - title: "可转债打新怎么操作：申购流程、中签规则与风险"
     keywords: "可转债打新, 可转债申购流程, 打新债风险"
     slug: "convertible-bond-ipo-guide"
