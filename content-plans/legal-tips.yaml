@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-15"
+last_generated: "2026-12-16"
 target_keywords:
   - accident legal checklist
   - boundary dispute resolution
@@ -88,7 +88,7 @@ topics:
   - title: "Child Custody Agreements: Key Factors Courts Consider"
     keywords: "child custody agreement factors, custody court considerations, how courts decide custody"
     slug: "child-custody-agreement-key-factors"
-    status: pending
+    status: published
   - title: "How to Handle a Traffic Ticket: Pay, Contest, or Negotiate"
     keywords: "how to handle traffic ticket, contest traffic ticket, fight speeding ticket"
     slug: "how-to-handle-traffic-ticket"
