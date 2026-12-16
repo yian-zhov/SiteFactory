@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2026-12-15"
+last_generated: "2026-12-16"
 target_keywords:
   - 401k employer match
   - 50/30/20 budget rule
@@ -44,7 +44,7 @@ topics:
   - title: "Index Funds vs Mutual Funds: Which Should You Choose?"
     keywords: "index funds vs mutual funds, index fund investing, mutual fund fees comparison"
     slug: "index-funds-vs-mutual-funds"
-    status: pending
+    status: published
   - title: "How to Start Investing with Only $100"
     keywords: "how to start investing with little money, investing with 100 dollars, beginner investing"
     slug: "start-investing-with-100-dollars"
