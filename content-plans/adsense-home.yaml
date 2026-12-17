@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-16"
+last_generated: "2026-12-17"
 target_keywords:
   - 2fa guide
   - account security recovery
@@ -96,7 +96,7 @@ topics:
   - title: "Google Search vs Bing vs DuckDuckGo: Honest Comparison"
     keywords: "google vs bing vs duckduckgo, search engine comparison, best search engine"
     slug: "google-vs-bing-vs-duckduckgo-comparison"
-    status: pending
+    status: published
   - title: "How to Set Up a VPN for Safe Browsing on Public Wi-Fi"
     keywords: "vpn public wifi, safe browsing vpn, vpn setup guide"
     slug: "vpn-safe-browsing-public-wifi"
