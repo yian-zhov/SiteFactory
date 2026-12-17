@@ -4,7 +4,7 @@
 site: legal-tips-zh
 niche: "法律小知识"
 publishing_schedule: "daily"
-last_generated: "2026-12-16"
+last_generated: "2026-12-17"
 target_keywords:
   - LPR四倍
   - N+1赔偿标准
@@ -96,7 +96,7 @@ topics:
   - title: "拖欠工资怎么维权？举报投诉与仲裁取证方法"
     keywords: "拖欠工资怎么办,欠薪维权,拖欠工资举报"
     slug: "unpaid-wages-recovery-methods"
-    status: pending
+    status: published
   - title: "打官司诉讼费怎么算？案件受理费标准与减免"
     keywords: "诉讼费怎么算,案件受理费标准,诉讼费减免"
     slug: "litigation-fee-calculation"
@@ -104,7 +104,7 @@ topics:
   - title: "签合同前必看：合同无效的几种常见情形"
     keywords: "合同无效情形,合同效力,无效合同法律后果"
     slug: "invalid-contract-common-cases"
-    status: pending
+    status: published
   - title: "交通事故私了要注意什么？私了协议效力与风险"
     keywords: "交通事故私了,私了协议有效吗,交通事故协商"
     slug: "traffic-accident-private-settlement"
