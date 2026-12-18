@@ -4,116 +4,116 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-17"
+last_generated: "2026-12-18"
 target_keywords:
-  - 4321理财法则
-  - ETF开户流程
-  - ETF怎么买
-  - 个人养老金值得买吗
-  - 个人养老金账户
-  - 中等收入理财规划
-  - 主动基金对比
-  - 保险怎么买
-  - 保险配置顺序
-  - 信用卡分期划算吗
+  - 不同年龄投资配置
+  - 专项附加扣除申报
+  - 个人征信报告怎么看
+  - 个税专项附加扣除
+  - 个税扣除项目
+  - 主动基金优缺点
+  - 保险多少钱合适
+  - 保险投保顺序
+  - 保额怎么计算
+  - 信用卡免息期
 topics:
-  - title: "新手如何开始基金定投：从零到第一笔投资的完整流程"
-    keywords: "基金定投怎么开始, 新手基金定投, 定投入门教程"
-    slug: "how-to-start-fund-regular-investment"
+  - title: "新手如何开始基金定投：完整入门指南"
+    keywords: "基金定投, 新手基金定投, 基金定投入门, 定投怎么开始"
+    slug: "beginner-fund-investment-plan-guide"
     status: published
-  - title: "货币基金和银行活期存款有什么区别，哪个更划算"
-    keywords: "货币基金和活期区别, 货币基金收益, 活期存款对比"
-    slug: "money-fund-vs-demand-deposit"
-    status: published
-  - title: "月光族如何强制储蓄：5个可执行的攒钱方法"
-    keywords: "月光族怎么存钱, 强制储蓄方法, 攒钱技巧"
-    slug: "how-to-save-money-for-spendthrifts"
-    status: published
-  - title: "指数基金和主动型基金怎么选：全面对比与适用人群"
-    keywords: "指数基金和主动基金区别, 指数基金怎么选, 主动基金对比"
-    slug: "index-fund-vs-active-fund"
-    status: published
-  - title: "个人资产配置入门：标准普尔家庭资产象限图怎么用"
-    keywords: "家庭资产配置, 标准普尔象限图, 资产配置比例"
-    slug: "personal-asset-allocation-quadrant"
-    status: published
-  - title: "信用卡分期还款的真实利率是多少，划不划算"
-    keywords: "信用卡分期利率, 分期手续费计算, 信用卡分期划算吗"
-    slug: "credit-card-installment-real-interest-rate"
-    status: published
-  - title: "工资到手如何分配：4321理财法则实操指南"
-    keywords: "4321理财法则, 工资分配方法, 工资理财规划"
-    slug: "salary-allocation-4321-rule"
-    status: published
-  - title: "国债怎么买：储蓄国债和记账式国债的购买流程与区别"
-    keywords: "国债怎么买, 储蓄国债购买, 记账式国债区别"
-    slug: "how-to-buy-treasury-bonds"
-    status: published
-  - title: "年化收益率和实际收益怎么换算，别被高收益数字骗了"
-    keywords: "年化收益率怎么算, 实际收益计算, 年化收益换算"
-    slug: "annualized-return-vs-actual-return"
-    status: published
-  - title: "保险怎么买才不踩坑：重疾险、医疗险、意外险配置顺序"
-    keywords: "保险怎么买, 重疾险医疗险区别, 保险配置顺序"
-    slug: "insurance-purchase-guide-order"
-    status: published
-  - title: "复利是什么：用复利计算看懂长期投资的力量"
-    keywords: "复利是什么意思, 复利计算公式, 复利效应"
-    slug: "what-is-compound-interest"
-    status: published
-  - title: "应急备用金该存多少、放在哪里最合适"
-    keywords: "应急备用金多少合适, 备用金放哪里, 家庭应急资金"
-    slug: "emergency-fund-amount-and-placement"
-    status: published
-  - title: "定投亏钱了要不要停：基金定投止盈止损策略详解"
-    keywords: "基金定投亏了怎么办, 定投止盈策略, 定投止损"
-    slug: "fund-regular-investment-stop-loss-strategy"
-    status: published
-  - title: "ETF是什么、怎么买：场内ETF开户与交易完整教程"
-    keywords: "ETF怎么买, ETF开户流程, 场内ETF交易"
-    slug: "what-is-etf-and-how-to-buy"
-    status: published
-  - title: "房贷提前还款划算吗：等额本息与等额本金对比分析"
-    keywords: "房贷提前还款划算吗, 等额本息和等额本金, 提前还贷计算"
-    slug: "should-you-prepay-mortgage"
-    status: published
-  - title: "基金A类和C类有什么区别，长期持有选哪个"
-    keywords: "基金A类和C类区别, 基金A类C类怎么选, 基金申购费"
-    slug: "fund-class-a-vs-class-c"
-    status: published
-  - title: "年收入20万家庭如何做理财规划：分阶段方案"
-    keywords: "年收入20万理财, 家庭理财方案, 中等收入理财规划"
-    slug: "family-financial-plan-200k-income"
-    status: published
-  - title: "黄金怎么投资：实物金、纸黄金、黄金ETF全面对比"
-    keywords: "黄金怎么投资, 黄金ETF, 纸黄金和实物金区别"
-    slug: "how-to-invest-in-gold-comparison"
-    status: published
-  - title: "基金净值高好还是低好，净值高低与投资价值的关系"
-    keywords: "基金净值高低, 基金净值高能买吗, 净值与收益关系"
-    slug: "fund-nav-high-or-low"
-    status: published
-  - title: "个人养老金账户值得开吗：税收优惠与投资品种解析"
-    keywords: "个人养老金账户, 个人养老金值得买吗, 养老金税收优惠"
-    slug: "personal-pension-account-guide"
-    status: published
-  - title: "如何看懂基金季报和年报：关键指标解读"
-    keywords: "基金季报怎么看, 基金年报解读, 基金持仓分析"
-    slug: "how-to-read-fund-reports"
-    status: published
-  - title: "存款利率下调后，闲钱放哪里收益更高"
-    keywords: "存款利率下调, 闲钱怎么理财, 存款替代产品"
-    slug: "where-to-put-money-after-rate-cut"
-    status: published
-  - title: "可转债打新怎么操作：申购流程、中签规则与风险"
-    keywords: "可转债打新, 可转债申购流程, 打新债风险"
-    slug: "convertible-bond-ipo-guide"
-    status: published
-  - title: "基金亏损后如何补仓：金字塔补仓法实操教学"
-    keywords: "基金补仓方法, 金字塔补仓法, 基金亏损补仓"
-    slug: "how-to-average-down-fund-losses"
+  - title: "货币基金和银行存款哪个更划算？收益与风险对比"
+    keywords: "货币基金和银行存款对比, 货币基金收益, 银行存款利率"
+    slug: "money-fund-vs-bank-deposit-comparison"
     status: pending
-  - title: "家庭记账怎么做才有效：从记账到预算管理的完整方法"
-    keywords: "家庭记账方法, 记账怎么做, 家庭预算管理"
-    slug: "how-to-keep-family-budget-records"
+  - title: "指数基金和主动基金的区别：普通人该怎么选"
+    keywords: "指数基金和主动基金区别, 指数基金怎么选, 主动基金优缺点"
+    slug: "index-fund-vs-active-fund-guide"
+    status: pending
+  - title: "如何制定家庭预算：实用月度记账与消费规划方法"
+    keywords: "家庭预算怎么做, 月度记账方法, 家庭消费规划"
+    slug: "family-budget-monthly-expense-plan"
+    status: pending
+  - title: "应急备用金需要存多少？计算与存放方式详解"
+    keywords: "应急备用金多少合适, 应急资金怎么存, 备用金计算方法"
+    slug: "emergency-fund-size-storage-guide"
+    status: pending
+  - title: "信用卡怎么用才省钱：免息期、还款与避坑指南"
+    keywords: "信用卡省钱技巧, 信用卡免息期, 信用卡还款避坑"
+    slug: "credit-card-save-money-tips"
+    status: pending
+  - title: "个人征信报告怎么看？查询方法与常见问题解读"
+    keywords: "个人征信报告怎么看, 征信查询方法, 征信常见问题"
+    slug: "how-to-read-personal-credit-report"
+    status: pending
+  - title: "社保和商业保险怎么搭配：基础保障配置思路"
+    keywords: "社保和商业保险搭配, 商业保险配置, 基础保障规划"
+    slug: "social-insurance-and-commercial-insurance"
+    status: pending
+  - title: "重疾险、医疗险、意外险怎么选？普通人投保顺序"
+    keywords: "重疾险医疗险意外险怎么选, 保险投保顺序, 普通人买保险"
+    slug: "insurance-priority-for-beginners"
+    status: pending
+  - title: "养老理财提前规划：不同年龄段的储蓄与投资方案"
+    keywords: "养老理财规划, 养老储蓄方案, 不同年龄投资配置"
+    slug: "retirement-savings-plan-by-age"
+    status: pending
+  - title: "孩子教育金怎么准备：稳健积累与长期投资思路"
+    keywords: "教育金怎么准备, 孩子教育储蓄, 教育金投资规划"
+    slug: "how-to-plan-child-education-fund"
+    status: pending
+  - title: "基金定投亏损了怎么办？补仓、止损与心态管理"
+    keywords: "基金定投亏损怎么办, 定投补仓方法, 定投止损策略"
+    slug: "what-to-do-when-fund-investment-loses"
+    status: pending
+  - title: "高风险高收益不等于稳赚：股票、基金、债券收益特征对比"
+    keywords: "股票基金债券对比, 高风险高收益资产, 投资品种收益特征"
+    slug: "stocks-funds-bonds-risk-return-compare"
+    status: pending
+  - title: "资产配置入门：股债比例如何根据自己的风险承受能力确定"
+    keywords: "资产配置入门, 股债比例怎么定, 风险承受能力评估"
+    slug: "asset-allocation-stock-bond-ratio"
+    status: pending
+  - title: "复利的力量：如何用长期投资实现财富增长"
+    keywords: "复利效应, 长期投资复利, 财富增长方法"
+    slug: "power-of-compound-interest-long-term"
+    status: pending
+  - title: "通货膨胀下如何保值：普通人可用的抗通胀理财方式"
+    keywords: "通货膨胀理财, 抗通胀资产, 普通人保值方法"
+    slug: "inflation-hedging-for-ordinary-people"
+    status: pending
+  - title: "基金赎回规则与手续费：什么时候卖出更合理"
+    keywords: "基金赎回规则, 基金手续费, 基金卖出时机"
+    slug: "fund-redemption-rules-and-fees"
+    status: pending
+  - title: "定期存款提前支取会损失多少？计算方法与替代方案"
+    keywords: "定期存款提前支取, 定期存款利息损失, 定期存款替代方案"
+    slug: "early-withdrawal-of-time-deposit"
+    status: pending
+  - title: "国债和银行理财哪个更适合稳健型投资者"
+    keywords: "国债和银行理财对比, 稳健型投资, 国债购买攻略"
+    slug: "treasury-bonds-vs-bank-wealth-products"
+    status: pending
+  - title: "月光族如何强制存钱：五种可执行的储蓄方法"
+    keywords: "月光族怎么存钱, 强制储蓄方法, 存钱技巧"
+    slug: "forced-savings-methods-for-spenders"
+    status: pending
+  - title: "家庭保险多少钱合适？保费预算与保额计算思路"
+    keywords: "家庭保险保费预算, 保额怎么计算, 保险多少钱合适"
+    slug: "family-insurance-budget-and-coverage"
+    status: pending
+  - title: "投资中的常见心理误区：追涨杀跌、过度自信与损失厌恶"
+    keywords: "投资心理误区, 追涨杀跌原因, 投资情绪管理"
+    slug: "common-investing-psychological-biases"
+    status: pending
+  - title: "基金组合怎么搭建：核心加卫星配置的实操方法"
+    keywords: "基金组合怎么搭建, 核心卫星配置, 基金组合实操"
+    slug: "how-to-build-core-satellite-fund-portfolio"
+    status: pending
+  - title: "个人所得税专项附加扣除怎么申报：常见项目与操作步骤"
+    keywords: "个税专项附加扣除, 专项附加扣除申报, 个税扣除项目"
+    slug: "individual-income-tax-deductions-guide"
+    status: pending
+  - title: "退休后如何管理养老金：领取节奏与低风险投资建议"
+    keywords: "退休养老金管理, 养老金领取规划, 退休低风险投资"
+    slug: "managing-pension-after-retirement"
     status: pending
