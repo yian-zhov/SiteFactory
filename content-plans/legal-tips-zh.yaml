@@ -4,7 +4,7 @@
 site: legal-tips-zh
 niche: "法律小知识"
 publishing_schedule: "daily"
-last_generated: "2026-12-17"
+last_generated: "2026-12-18"
 target_keywords:
   - LPR四倍
   - N+1赔偿标准
@@ -100,7 +100,7 @@ topics:
   - title: "打官司诉讼费怎么算？案件受理费标准与减免"
     keywords: "诉讼费怎么算,案件受理费标准,诉讼费减免"
     slug: "litigation-fee-calculation"
-    status: pending
+    status: published
   - title: "签合同前必看：合同无效的几种常见情形"
     keywords: "合同无效情形,合同效力,无效合同法律后果"
     slug: "invalid-contract-common-cases"
