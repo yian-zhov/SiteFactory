@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-17"
+last_generated: "2026-12-18"
 target_keywords:
   - accident legal checklist
   - boundary dispute resolution
@@ -96,7 +96,7 @@ topics:
   - title: "Understanding Non-Disclosure Agreements Before You Sign"
     keywords: "non-disclosure agreement explained, nda terms, should i sign an nda"
     slug: "understanding-nda-before-signing"
-    status: pending
+    status: published
   - title: "How to Protect Your Intellectual Property as a Freelancer"
     keywords: "freelancer intellectual property, protect your work freelancing, ip rights freelancer"
     slug: "protect-intellectual-property-freelancer"
