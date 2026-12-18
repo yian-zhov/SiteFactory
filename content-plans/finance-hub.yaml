@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2026-12-17"
+last_generated: "2026-12-18"
 target_keywords:
   - 401k employer match
   - 50/30/20 budget rule
@@ -60,7 +60,7 @@ topics:
   - title: "Roth IRA vs Traditional IRA: Which Is Right for You?"
     keywords: "roth ira vs traditional ira, roth vs traditional, ira comparison"
     slug: "roth-ira-vs-traditional-ira"
-    status: pending
+    status: published
   - title: "How Much Should You Save for Retirement?"
     keywords: "how much to save for retirement, retirement savings rule of thumb, retirement savings by age"
     slug: "how-much-to-save-for-retirement"
@@ -68,7 +68,7 @@ topics:
   - title: "Understanding 401(k) Matching and How to Maximize It"
     keywords: "401k employer match, how 401k matching works, maximize 401k match"
     slug: "understanding-401k-matching"
-    status: pending
+    status: published
   - title: "Compound Interest Explained: How Small Savings Grow"
     keywords: "compound interest explained, compound interest examples, power of compound interest"
     slug: "compound-interest-explained"
