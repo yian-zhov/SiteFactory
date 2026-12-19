@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-18"
+last_generated: "2026-12-19"
 target_keywords:
   - accident legal checklist
   - boundary dispute resolution
@@ -100,7 +100,7 @@ topics:
   - title: "How to Protect Your Intellectual Property as a Freelancer"
     keywords: "freelancer intellectual property, protect your work freelancing, ip rights freelancer"
     slug: "protect-intellectual-property-freelancer"
-    status: pending
+    status: published
   - title: "Wills vs Living Trusts: Which Estate Plan Fits You?"
     keywords: "wills vs living trusts, living trust benefits, estate planning comparison"
     slug: "wills-vs-living-trusts-comparison"
