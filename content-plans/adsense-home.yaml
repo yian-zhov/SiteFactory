@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-18"
+last_generated: "2026-12-19"
 target_keywords:
   - 2fa guide
   - account security recovery
@@ -104,7 +104,7 @@ topics:
   - title: "How to Recover Your Accounts After a Hack: Step-by-Step"
     keywords: "recover hacked account, hacked email recovery, account security recovery"
     slug: "recover-accounts-after-hack"
-    status: pending
+    status: published
   - title: "How to Evaluate Sources on Search Engine Results Pages"
     keywords: "evaluate search results, credible sources online, serp source evaluation"
     slug: "evaluate-sources-search-results"
