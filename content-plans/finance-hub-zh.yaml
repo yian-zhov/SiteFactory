@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-18"
+last_generated: "2026-12-19"
 target_keywords:
   - 不同年龄投资配置
   - 专项附加扣除申报
@@ -24,7 +24,7 @@ topics:
   - title: "货币基金和银行存款哪个更划算？收益与风险对比"
     keywords: "货币基金和银行存款对比, 货币基金收益, 银行存款利率"
     slug: "money-fund-vs-bank-deposit-comparison"
-    status: pending
+    status: published
   - title: "指数基金和主动基金的区别：普通人该怎么选"
     keywords: "指数基金和主动基金区别, 指数基金怎么选, 主动基金优缺点"
     slug: "index-fund-vs-active-fund-guide"
