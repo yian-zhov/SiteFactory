@@ -4,7 +4,7 @@
 site: legal-tips-zh
 niche: "法律小知识"
 publishing_schedule: "daily"
-last_generated: "2026-12-18"
+last_generated: "2026-12-19"
 target_keywords:
   - LPR四倍
   - N+1赔偿标准
@@ -108,7 +108,7 @@ topics:
   - title: "交通事故私了要注意什么？私了协议效力与风险"
     keywords: "交通事故私了,私了协议有效吗,交通事故协商"
     slug: "traffic-accident-private-settlement"
-    status: pending
+    status: published
   - title: "房屋买卖合同纠纷：定金、违约金与解除合同"
     keywords: "房屋买卖合同纠纷,购房定金能退吗,购房违约金"
     slug: "home-purchase-contract-disputes"
@@ -116,4 +116,4 @@ topics:
   - title: "未成年人打赏主播能要回吗？游戏充值退款法律依据"
     keywords: "未成年打赏退款,游戏充值能退吗,未成年人充值退款"
     slug: "minors-tipping-game-refund"
-    status: pending
+    status: published
