@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2026-12-18"
+last_generated: "2026-12-19"
 target_keywords:
   - 401k employer match
   - 50/30/20 budget rule
@@ -64,7 +64,7 @@ topics:
   - title: "How Much Should You Save for Retirement?"
     keywords: "how much to save for retirement, retirement savings rule of thumb, retirement savings by age"
     slug: "how-much-to-save-for-retirement"
-    status: pending
+    status: published
   - title: "Understanding 401(k) Matching and How to Maximize It"
     keywords: "401k employer match, how 401k matching works, maximize 401k match"
     slug: "understanding-401k-matching"
@@ -76,7 +76,7 @@ topics:
   - title: "High-Yield Savings Accounts vs CDs: Where to Park Cash"
     keywords: "high yield savings vs cd, hysa vs cd, best place to park cash"
     slug: "high-yield-savings-vs-cds"
-    status: pending
+    status: published
   - title: "How to Create a Monthly Budget That Actually Works"
     keywords: "how to create a monthly budget, monthly budgeting tips, budget planning"
     slug: "create-monthly-budget-that-works"
@@ -84,7 +84,7 @@ topics:
   - title: "Zero-Based Budgeting: Step-by-Step Guide"
     keywords: "zero based budgeting, zero based budget steps, zero sum budgeting"
     slug: "zero-based-budgeting-guide"
-    status: pending
+    status: published
   - title: "Renting vs Buying a Home: How to Decide"
     keywords: "renting vs buying a home, rent vs buy calculator, should i buy or rent"
     slug: "renting-vs-buying-home"
