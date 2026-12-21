@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-20"
+last_generated: "2026-12-21"
 target_keywords:
   - accident legal checklist
   - boundary dispute resolution
@@ -108,7 +108,7 @@ topics:
   - title: "How to File a Complaint Against a Business Legally"
     keywords: "how to file complaint against business, consumer complaint process, business complaint legal"
     slug: "how-to-file-complaint-against-business"
-    status: pending
+    status: published
   - title: "Inheritance Rights: What You Are Entitled to After a Death"
     keywords: "inheritance rights, what am i entitled to inherit, estate inheritance laws"
     slug: "inheritance-rights-after-death"
