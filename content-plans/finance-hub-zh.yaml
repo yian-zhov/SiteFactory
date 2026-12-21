@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-20"
+last_generated: "2026-12-21"
 target_keywords:
   - 不同年龄投资配置
   - 专项附加扣除申报
@@ -32,7 +32,7 @@ topics:
   - title: "如何制定家庭预算：实用月度记账与消费规划方法"
     keywords: "家庭预算怎么做, 月度记账方法, 家庭消费规划"
     slug: "family-budget-monthly-expense-plan"
-    status: pending
+    status: published
   - title: "应急备用金需要存多少？计算与存放方式详解"
     keywords: "应急备用金多少合适, 应急资金怎么存, 备用金计算方法"
     slug: "emergency-fund-size-storage-guide"
