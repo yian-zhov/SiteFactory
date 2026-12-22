@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-21"
+last_generated: "2026-12-22"
 target_keywords:
   - 不同年龄投资配置
   - 专项附加扣除申报
@@ -36,7 +36,7 @@ topics:
   - title: "应急备用金需要存多少？计算与存放方式详解"
     keywords: "应急备用金多少合适, 应急资金怎么存, 备用金计算方法"
     slug: "emergency-fund-size-storage-guide"
-    status: pending
+    status: published
   - title: "信用卡怎么用才省钱：免息期、还款与避坑指南"
     keywords: "信用卡省钱技巧, 信用卡免息期, 信用卡还款避坑"
     slug: "credit-card-save-money-tips"
