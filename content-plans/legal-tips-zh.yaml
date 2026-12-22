@@ -4,7 +4,7 @@
 site: legal-tips-zh
 niche: "法律小知识"
 publishing_schedule: "daily"
-last_generated: "2026-12-21"
+last_generated: "2026-12-22"
 target_keywords:
   - 12315投诉流程
   - LPR四倍
@@ -28,7 +28,7 @@ topics:
   - title: "公司拖欠工资怎么办？劳动仲裁申请流程与证据清单"
     keywords: "公司拖欠工资怎么办, 劳动仲裁申请流程, 拖欠工资证据, 工资支付争议"
     slug: "unpaid-wages-labor-arbitration-process"
-    status: pending
+    status: published
   - title: "加班费怎么算？法定加班工资标准与举证方法详解"
     keywords: "加班费怎么算, 法定加班工资标准, 加班费计算基数, 加班举证"
     slug: "overtime-pay-calculation-standard"
