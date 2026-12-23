@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-22"
+last_generated: "2026-12-23"
 target_keywords:
   - DUI traffic stop rights
   - GDPR explained for individuals
@@ -24,7 +24,7 @@ topics:
   - title: "What to Do If You're Pulled Over for Suspected DUI"
     keywords: "pulled over for DUI, DUI traffic stop rights, what to do when arrested for DUI"
     slug: "what-to-do-pulled-over-dui"
-    status: pending
+    status: published
   - title: "Tenant Rights When a Landlord Refuses to Return Your Security Deposit"
     keywords: "landlord won't return security deposit, security deposit laws, tenant deposit rights"
     slug: "tenant-rights-security-deposit-refund"
