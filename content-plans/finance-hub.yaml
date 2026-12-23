@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2026-12-22"
+last_generated: "2026-12-23"
 target_keywords:
   - 401k employer match
   - 50/30/20 budget rule
@@ -100,7 +100,7 @@ topics:
   - title: "Term Life vs Whole Life Insurance: Key Differences"
     keywords: "term life vs whole life insurance, life insurance comparison, term vs permanent life insurance"
     slug: "term-life-vs-whole-life-insurance"
-    status: pending
+    status: published
   - title: "How to File Your Taxes for the First Time"
     keywords: "how to file taxes for the first time, first time tax filing, beginner tax guide"
     slug: "file-taxes-first-time"
