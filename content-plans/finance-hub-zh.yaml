@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-22"
+last_generated: "2026-12-23"
 target_keywords:
   - 不同年龄投资配置
   - 专项附加扣除申报
@@ -40,7 +40,7 @@ topics:
   - title: "信用卡怎么用才省钱：免息期、还款与避坑指南"
     keywords: "信用卡省钱技巧, 信用卡免息期, 信用卡还款避坑"
     slug: "credit-card-save-money-tips"
-    status: pending
+    status: published
   - title: "个人征信报告怎么看？查询方法与常见问题解读"
     keywords: "个人征信报告怎么看, 征信查询方法, 征信常见问题"
     slug: "how-to-read-personal-credit-report"
