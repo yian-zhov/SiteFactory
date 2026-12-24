@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-23"
+last_generated: "2026-12-24"
 target_keywords:
   - academic search without login
   - advanced flight filters
@@ -32,7 +32,7 @@ topics:
   - title: "How to Use Reverse Image Search to Find Sources and Verify Photos"
     keywords: "reverse image search, find image source, verify photo online, google lens search"
     slug: "reverse-image-search-guide"
-    status: pending
+    status: published
   - title: "How to Search Reddit Effectively: Tips and Tricks for Better Answers"
     keywords: "search reddit, reddit search tips, find reddit threads, reddit search operators"
     slug: "how-to-search-reddit-effectively"
