@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-23"
+last_generated: "2026-12-24"
 target_keywords:
   - DUI traffic stop rights
   - GDPR explained for individuals
@@ -28,7 +28,7 @@ topics:
   - title: "Tenant Rights When a Landlord Refuses to Return Your Security Deposit"
     keywords: "landlord won't return security deposit, security deposit laws, tenant deposit rights"
     slug: "tenant-rights-security-deposit-refund"
-    status: pending
+    status: published
   - title: "How to File a Small Claims Lawsuit: Complete Guide"
     keywords: "how to file small claims lawsuit, small claims court procedure, suing someone small claims"
     slug: "how-to-file-small-claims-lawsuit"
