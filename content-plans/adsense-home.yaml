@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-24"
+last_generated: "2026-12-25"
 target_keywords:
   - academic search without login
   - advanced flight filters
@@ -36,7 +36,7 @@ topics:
   - title: "How to Search Reddit Effectively: Tips and Tricks for Better Answers"
     keywords: "search reddit, reddit search tips, find reddit threads, reddit search operators"
     slug: "how-to-search-reddit-effectively"
-    status: pending
+    status: published
   - title: "How to Use Google Scholar for Academic Research Without a University Login"
     keywords: "google scholar research, google scholar tips, academic search without login, find research papers online"
     slug: "google-scholar-research-guide"
@@ -44,7 +44,7 @@ topics:
   - title: "How to Check If Your Email Address Has Been Leaked in a Data Breach"
     keywords: "email data breach check, have i been pwned, email leaked online, data breach lookup"
     slug: "check-email-data-breach"
-    status: pending
+    status: published
   - title: "How to Spot Phishing Websites Before You Enter Your Password"
     keywords: "spot phishing website, phishing URL signs, fake website check, avoid phishing scams"
     slug: "spot-phishing-websites"
@@ -52,7 +52,7 @@ topics:
   - title: "How to Create Strong Passwords and Manage Them Safely"
     keywords: "strong password guide, password manager tips, secure passwords, password safety"
     slug: "strong-passwords-management-guide"
-    status: pending
+    status: published
   - title: "How to Recognize Fake Online Reviews and Avoid Bad Products"
     keywords: "fake online reviews, spot fake reviews, review authenticity check, avoid scam products"
     slug: "recognize-fake-online-reviews"
