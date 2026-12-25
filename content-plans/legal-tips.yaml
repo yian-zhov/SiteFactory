@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-24"
+last_generated: "2026-12-25"
 target_keywords:
   - DUI traffic stop rights
   - GDPR explained for individuals
@@ -32,7 +32,7 @@ topics:
   - title: "How to File a Small Claims Lawsuit: Complete Guide"
     keywords: "how to file small claims lawsuit, small claims court procedure, suing someone small claims"
     slug: "how-to-file-small-claims-lawsuit"
-    status: pending
+    status: published
   - title: "Employment Contract Red Flags: What to Look For Before Signing"
     keywords: "employment contract red flags, review job offer contract, unfair employment contract clauses"
     slug: "employment-contract-red-flags"
