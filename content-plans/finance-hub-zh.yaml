@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-24"
+last_generated: "2026-12-25"
 target_keywords:
   - 不同年龄投资配置
   - 专项附加扣除申报
@@ -48,7 +48,7 @@ topics:
   - title: "社保和商业保险怎么搭配：基础保障配置思路"
     keywords: "社保和商业保险搭配, 商业保险配置, 基础保障规划"
     slug: "social-insurance-and-commercial-insurance"
-    status: pending
+    status: published
   - title: "重疾险、医疗险、意外险怎么选？普通人投保顺序"
     keywords: "重疾险医疗险意外险怎么选, 保险投保顺序, 普通人买保险"
     slug: "insurance-priority-for-beginners"
