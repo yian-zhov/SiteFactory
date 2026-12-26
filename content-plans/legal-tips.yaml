@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-25"
+last_generated: "2026-12-26"
 target_keywords:
   - DUI traffic stop rights
   - GDPR explained for individuals
@@ -36,7 +36,7 @@ topics:
   - title: "Employment Contract Red Flags: What to Look For Before Signing"
     keywords: "employment contract red flags, review job offer contract, unfair employment contract clauses"
     slug: "employment-contract-red-flags"
-    status: pending
+    status: published
   - title: "What Is a Power of Attorney and When Do You Need One?"
     keywords: "power of attorney explained, when do you need power of attorney, types of power of attorney"
     slug: "power-of-attorney-explained"
