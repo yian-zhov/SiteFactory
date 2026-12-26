@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-25"
+last_generated: "2026-12-26"
 target_keywords:
   - academic search without login
   - advanced flight filters
@@ -40,7 +40,7 @@ topics:
   - title: "How to Use Google Scholar for Academic Research Without a University Login"
     keywords: "google scholar research, google scholar tips, academic search without login, find research papers online"
     slug: "google-scholar-research-guide"
-    status: pending
+    status: published
   - title: "How to Check If Your Email Address Has Been Leaked in a Data Breach"
     keywords: "email data breach check, have i been pwned, email leaked online, data breach lookup"
     slug: "check-email-data-breach"
