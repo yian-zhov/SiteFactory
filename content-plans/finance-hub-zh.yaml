@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-25"
+last_generated: "2026-12-26"
 target_keywords:
   - 不同年龄投资配置
   - 专项附加扣除申报
@@ -56,7 +56,7 @@ topics:
   - title: "养老理财提前规划：不同年龄段的储蓄与投资方案"
     keywords: "养老理财规划, 养老储蓄方案, 不同年龄投资配置"
     slug: "retirement-savings-plan-by-age"
-    status: pending
+    status: published
   - title: "孩子教育金怎么准备：稳健积累与长期投资思路"
     keywords: "教育金怎么准备, 孩子教育储蓄, 教育金投资规划"
     slug: "how-to-plan-child-education-fund"
