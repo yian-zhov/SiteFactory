@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2026-12-26"
+last_generated: "2026-12-27"
 target_keywords:
   - 50/30/20 budget rule
   - are target date funds good
@@ -24,7 +24,7 @@ topics:
   - title: "50/30/20 Budget Rule Explained With Real Examples"
     keywords: "50/30/20 budget rule, budgeting rule explained, how to budget income"
     slug: "50-30-20-budget-rule-examples"
-    status: pending
+    status: published
   - title: "Index Funds vs ETFs: Which Should Beginners Choose?"
     keywords: "index funds vs etfs, index funds for beginners, etf investing comparison"
     slug: "index-funds-vs-etfs-beginners"
