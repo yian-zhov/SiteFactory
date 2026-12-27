@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-26"
+last_generated: "2026-12-27"
 target_keywords:
   - academic search without login
   - advanced flight filters
@@ -48,7 +48,7 @@ topics:
   - title: "How to Spot Phishing Websites Before You Enter Your Password"
     keywords: "spot phishing website, phishing URL signs, fake website check, avoid phishing scams"
     slug: "spot-phishing-websites"
-    status: pending
+    status: published
   - title: "How to Create Strong Passwords and Manage Them Safely"
     keywords: "strong password guide, password manager tips, secure passwords, password safety"
     slug: "strong-passwords-management-guide"
