@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-27"
+last_generated: "2026-12-28"
 target_keywords:
   - DUI traffic stop rights
   - GDPR explained for individuals
@@ -44,7 +44,7 @@ topics:
   - title: "How to Dispute an Incorrect Charge on Your Credit Card"
     keywords: "credit card charge dispute, dispute incorrect credit card charge, credit card billing error rights"
     slug: "how-to-dispute-credit-card-charge"
-    status: pending
+    status: published
   - title: "Can You Be Fired for Taking Sick Leave? Know Your Rights"
     keywords: "fired for taking sick leave, sick leave workplace rights, illegal termination sick days"
     slug: "fired-taking-sick-leave-rights"
