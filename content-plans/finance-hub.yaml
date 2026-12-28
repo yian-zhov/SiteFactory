@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2026-12-27"
+last_generated: "2026-12-28"
 target_keywords:
   - 50/30/20 budget rule
   - are target date funds good
@@ -32,7 +32,7 @@ topics:
   - title: "How Compound Interest Works and How to Earn It"
     keywords: "how compound interest works, compound interest examples, compound interest investing"
     slug: "how-compound-interest-works"
-    status: pending
+    status: published
   - title: "Roth IRA vs Traditional IRA: Key Differences Explained"
     keywords: "roth ira vs traditional ira, ira comparison, retirement account differences"
     slug: "roth-ira-vs-traditional-ira"
@@ -48,7 +48,7 @@ topics:
   - title: "Debt Avalanche vs Snowball: Complete Comparison"
     keywords: "debt avalanche vs snowball, debt payoff methods compared, avalanche method debt"
     slug: "debt-avalanche-vs-snowball"
-    status: pending
+    status: published
   - title: "How to Check and Improve Your Credit Score"
     keywords: "how to check credit score, improve credit score, credit score tips"
     slug: "check-and-improve-credit-score"
