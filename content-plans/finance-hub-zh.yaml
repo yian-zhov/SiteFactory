@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-27"
+last_generated: "2026-12-28"
 target_keywords:
   - 不同年龄投资配置
   - 专项附加扣除申报
@@ -64,7 +64,7 @@ topics:
   - title: "基金定投亏损了怎么办？补仓、止损与心态管理"
     keywords: "基金定投亏损怎么办, 定投补仓方法, 定投止损策略"
     slug: "what-to-do-when-fund-investment-loses"
-    status: pending
+    status: published
   - title: "高风险高收益不等于稳赚：股票、基金、债券收益特征对比"
     keywords: "股票基金债券对比, 高风险高收益资产, 投资品种收益特征"
     slug: "stocks-funds-bonds-risk-return-compare"
