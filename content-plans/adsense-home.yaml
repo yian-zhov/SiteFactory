@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-27"
+last_generated: "2026-12-28"
 target_keywords:
   - academic search without login
   - advanced flight filters
@@ -56,7 +56,7 @@ topics:
   - title: "How to Recognize Fake Online Reviews and Avoid Bad Products"
     keywords: "fake online reviews, spot fake reviews, review authenticity check, avoid scam products"
     slug: "recognize-fake-online-reviews"
-    status: pending
+    status: published
   - title: "How to Use Safe Search Settings to Block Explicit Content for Kids"
     keywords: "safe search settings, block explicit content, google safe search, kid safe browsing"
     slug: "safe-search-settings-for-kids"
