@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-28"
+last_generated: "2026-12-29"
 target_keywords:
   - 不同年龄投资配置
   - 专项附加扣除申报
@@ -68,7 +68,7 @@ topics:
   - title: "高风险高收益不等于稳赚：股票、基金、债券收益特征对比"
     keywords: "股票基金债券对比, 高风险高收益资产, 投资品种收益特征"
     slug: "stocks-funds-bonds-risk-return-compare"
-    status: pending
+    status: published
   - title: "资产配置入门：股债比例如何根据自己的风险承受能力确定"
     keywords: "资产配置入门, 股债比例怎么定, 风险承受能力评估"
     slug: "asset-allocation-stock-bond-ratio"
