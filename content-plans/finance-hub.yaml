@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2026-12-28"
+last_generated: "2026-12-29"
 target_keywords:
   - 50/30/20 budget rule
   - are target date funds good
@@ -40,7 +40,7 @@ topics:
   - title: "Beginner's Guide to Dollar-Cost Averaging"
     keywords: "dollar-cost averaging guide, dca investing strategy, averaging into the market"
     slug: "dollar-cost-averaging-guide"
-    status: pending
+    status: published
   - title: "How to Pay Off Credit Card Debt Fast: 7 Proven Strategies"
     keywords: "how to pay off credit card debt, credit card debt strategies, debt payoff plan"
     slug: "pay-off-credit-card-debt-fast"
@@ -60,7 +60,7 @@ topics:
   - title: "High-Yield Savings Accounts vs Money Market Funds"
     keywords: "high yield savings vs money market, best place to save money, savings account comparison"
     slug: "high-yield-savings-vs-money-market"
-    status: pending
+    status: published
   - title: "Dividend Investing for Beginners: How to Build Passive Income"
     keywords: "dividend investing for beginners, dividend passive income, dividend stocks guide"
     slug: "dividend-investing-for-beginners"
