@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-28"
+last_generated: "2026-12-29"
 target_keywords:
   - DUI traffic stop rights
   - GDPR explained for individuals
@@ -48,7 +48,7 @@ topics:
   - title: "Can You Be Fired for Taking Sick Leave? Know Your Rights"
     keywords: "fired for taking sick leave, sick leave workplace rights, illegal termination sick days"
     slug: "fired-taking-sick-leave-rights"
-    status: pending
+    status: published
   - title: "Steps to Take After a Car Accident That Isn't Your Fault"
     keywords: "car accident not my fault, what to do after car accident, not at fault accident steps"
     slug: "steps-after-not-at-fault-car-accident"
