@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-29"
+last_generated: "2026-12-30"
 target_keywords:
   - DUI traffic stop rights
   - GDPR explained for individuals
@@ -52,7 +52,7 @@ topics:
   - title: "Steps to Take After a Car Accident That Isn't Your Fault"
     keywords: "car accident not my fault, what to do after car accident, not at fault accident steps"
     slug: "steps-after-not-at-fault-car-accident"
-    status: pending
+    status: published
   - title: "How to Legally Break a Lease Early Without Penalty"
     keywords: "break lease early, early lease termination, break apartment lease without penalty"
     slug: "break-lease-early-without-penalty"
