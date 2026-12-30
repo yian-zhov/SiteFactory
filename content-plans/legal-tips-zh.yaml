@@ -4,7 +4,7 @@
 site: legal-tips-zh
 niche: "法律小知识"
 publishing_schedule: "daily"
-last_generated: "2026-12-29"
+last_generated: "2026-12-30"
 target_keywords:
   - 12315投诉流程
   - LPR四倍
@@ -60,7 +60,7 @@ topics:
   - title: "婚前财产婚后会变成共同财产吗？夫妻财产约定与分割"
     keywords: "婚前财产转共同财产, 夫妻共同财产认定, 婚前财产协议, 离婚财产分割"
     slug: "premarital-property-after-marriage-rules"
-    status: pending
+    status: published
   - title: "离婚时彩礼能要回来吗？彩礼返还的法定情形与举证"
     keywords: "离婚彩礼返还, 彩礼返还法定情形, 彩礼纠纷举证, 结婚彩礼退吗"
     slug: "bride-price-return-on-divorce"
