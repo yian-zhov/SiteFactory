@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-29"
+last_generated: "2026-12-30"
 target_keywords:
   - 不同年龄投资配置
   - 专项附加扣除申报
@@ -72,7 +72,7 @@ topics:
   - title: "资产配置入门：股债比例如何根据自己的风险承受能力确定"
     keywords: "资产配置入门, 股债比例怎么定, 风险承受能力评估"
     slug: "asset-allocation-stock-bond-ratio"
-    status: pending
+    status: published
   - title: "复利的力量：如何用长期投资实现财富增长"
     keywords: "复利效应, 长期投资复利, 财富增长方法"
     slug: "power-of-compound-interest-long-term"
