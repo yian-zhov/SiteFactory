@@ -4,7 +4,7 @@
 site: adsense-home
 niche: "search123"
 publishing_schedule: "daily"
-last_generated: "2026-12-30"
+last_generated: "2026-12-31"
 target_keywords:
   - academic search without login
   - advanced flight filters
@@ -68,7 +68,7 @@ topics:
   - title: "How to Clear Your Browser Search History and Protect Your Privacy"
     keywords: "clear search history, browser privacy settings, delete browsing history, search privacy"
     slug: "clear-search-history-privacy"
-    status: pending
+    status: published
   - title: "How to Search Job Listings Smarter: Filters, Keywords, and Alerts"
     keywords: "search job listings, job search keywords, job search filters, job alerts tips"
     slug: "search-job-listings-smarter"
