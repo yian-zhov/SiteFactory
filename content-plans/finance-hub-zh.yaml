@@ -4,7 +4,7 @@
 site: finance-hub-zh
 niche: "理财攻略"
 publishing_schedule: "daily"
-last_generated: "2026-12-31"
+last_generated: "2027-01-01"
 target_keywords:
   - 不同年龄投资配置
   - 专项附加扣除申报
@@ -80,7 +80,7 @@ topics:
   - title: "通货膨胀下如何保值：普通人可用的抗通胀理财方式"
     keywords: "通货膨胀理财, 抗通胀资产, 普通人保值方法"
     slug: "inflation-hedging-for-ordinary-people"
-    status: pending
+    status: published
   - title: "基金赎回规则与手续费：什么时候卖出更合理"
     keywords: "基金赎回规则, 基金手续费, 基金卖出时机"
     slug: "fund-redemption-rules-and-fees"
