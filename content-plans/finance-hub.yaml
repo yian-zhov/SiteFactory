@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2026-12-31"
+last_generated: "2027-01-01"
 target_keywords:
   - 50/30/20 budget rule
   - are target date funds good
@@ -68,7 +68,7 @@ topics:
   - title: "How to Diversify Your Investment Portfolio Properly"
     keywords: "how to diversify portfolio, portfolio diversification guide, asset allocation tips"
     slug: "diversify-investment-portfolio"
-    status: pending
+    status: published
   - title: "Target-Date Funds: Are They Worth It for Retirement Savers?"
     keywords: "target date funds explained, are target date funds good, retirement fund comparison"
     slug: "target-date-funds-worth-it"
