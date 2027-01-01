@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2026-12-31"
+last_generated: "2027-01-01"
 target_keywords:
   - DUI traffic stop rights
   - GDPR explained for individuals
@@ -60,7 +60,7 @@ topics:
   - title: "GDPR and Your Personal Data: Practical Guide for Everyday Users"
     keywords: "GDPR personal data rights, GDPR explained for individuals, data privacy rights"
     slug: "gdpr-personal-data-guide"
-    status: pending
+    status: published
   - title: "How to Handle Online Defamation and Negative Reviews Legally"
     keywords: "online defamation legal options, remove negative online review, internet defamation laws"
     slug: "online-defamation-legal-handling"
