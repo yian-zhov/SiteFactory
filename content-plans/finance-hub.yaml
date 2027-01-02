@@ -4,7 +4,7 @@
 site: finance-hub
 niche: "finance hub"
 publishing_schedule: "daily"
-last_generated: "2027-01-01"
+last_generated: "2027-01-02"
 target_keywords:
   - 50/30/20 budget rule
   - are target date funds good
@@ -76,7 +76,7 @@ topics:
   - title: "How to Save Money for a House Down Payment Faster"
     keywords: "how to save for house down payment, down payment savings plan, save faster for home"
     slug: "save-for-house-down-payment"
-    status: pending
+    status: published
   - title: "10 Common Investing Mistakes Beginners Should Avoid"
     keywords: "common investing mistakes, beginner investing mistakes, investing pitfalls"
     slug: "common-investing-mistakes-beginners"
@@ -84,7 +84,7 @@ topics:
   - title: "How to Start Investing With Just $100"
     keywords: "how to invest $100, start investing small amounts, investing with little money"
     slug: "start-investing-with-100-dollars"
-    status: pending
+    status: published
   - title: "HSAs vs FSAs: Which Health Savings Account Is Right?"
     keywords: "hsa vs fsa, health savings account comparison, flexible spending account differences"
     slug: "hsa-vs-fsa-comparison"
@@ -92,7 +92,7 @@ topics:
   - title: "How to Reduce Taxes on Investment Gains Legally"
     keywords: "reduce investment taxes, capital gains tax strategies, tax efficient investing"
     slug: "reduce-taxes-investment-gains"
-    status: pending
+    status: published
   - title: "Life Insurance Types Explained: Term vs Whole vs Universal"
     keywords: "life insurance types explained, term vs whole life, universal life insurance"
     slug: "life-insurance-types-explained"
