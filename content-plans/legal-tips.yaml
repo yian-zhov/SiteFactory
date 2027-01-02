@@ -4,7 +4,7 @@
 site: legal-tips
 niche: "legal tips"
 publishing_schedule: "daily"
-last_generated: "2027-01-01"
+last_generated: "2027-01-02"
 target_keywords:
   - DUI traffic stop rights
   - GDPR explained for individuals
@@ -64,7 +64,7 @@ topics:
   - title: "How to Handle Online Defamation and Negative Reviews Legally"
     keywords: "online defamation legal options, remove negative online review, internet defamation laws"
     slug: "online-defamation-legal-handling"
-    status: pending
+    status: published
   - title: "Do You Need a Lawyer to Buy or Sell a House?"
     keywords: "lawyer required to buy house, conveyancing lawyer needed, legal help buying selling home"
     slug: "need-lawyer-buy-sell-house"
